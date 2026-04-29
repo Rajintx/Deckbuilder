@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="SkillCard" load_steps=2 format=3 uid="uid://ccjnhuquwxwpt"]
+[gd_resource type="Resource" script_class="SkillCard" load_steps=3 format=3 uid="uid://ccjnhuquwxwpt"]
 
 [ext_resource type="Script" uid="uid://7nj21odftuwf" path="res://src/cards/skill_card.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://e5bedh43130m" path="res://assets/sprites/cards/defend.png" id="2_texture"]
 
 [resource]
 script = ExtResource("1_script")
@@ -8,4 +9,5 @@ block = 5
 title = "Block"
 description = "Gain 5 Block."
 cost = 1
+icon = ExtResource("2_texture")
 type = 1

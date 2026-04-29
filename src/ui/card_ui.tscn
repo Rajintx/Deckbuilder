@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="Script" path="res://src/ui/card_ui.gd" id="1_script"]
+[ext_resource type="Shader" path="res://src/ui/lensflare.gdshader" id="2_shader"]
 
 [node name="CardUI" type="Control"]
 custom_minimum_size = Vector2(150, 200)
@@ -42,6 +43,13 @@ custom_minimum_size = Vector2(0, 80)
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 5
+
+[node name="IconShader" type="ShaderMaterial" parent="Margin/VBox/Icon"]
+shader = ExtResource("2_shader")
+shader_parameter/shine_strength = 0.2
+shader_parameter/shine_speed = 1.5
+shader_parameter/shine_position = Vector2(0.3, 0.3)
+shader_parameter/shine_size = 0.2
 
 [node name="Description" type="Label" parent="Margin/VBox"]
 layout_mode = 2

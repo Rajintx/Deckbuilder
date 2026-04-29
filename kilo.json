@@ -1,0 +1,13 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "mcp": {
+    "pixellab": {
+      "type": "remote",
+      "url": "https://api.pixellab.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ee90af3f-0897-4d93-bd92-c06fa5aef78a"
+      },
+      "enabled": true
+    }
+  }
+}

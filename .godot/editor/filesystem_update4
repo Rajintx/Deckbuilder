@@ -1,3 +1,6 @@
 res://src/battle/battle.tscn
 res://src/player/player.tscn
 res://src/player/player.gd
+res://src/cards/block.tres
+res://src/cards/strike.tres
+res://src/ui/card_ui.tscn
