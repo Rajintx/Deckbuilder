@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AttackCard" load_steps=2 format=3 uid="uid://dg1j1p2rexxpd"]
+
+[ext_resource type="Script" uid="uid://dbnsvtavttpru" path="res://src/cards/attack_card.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+damage = 6
+title = "Strike"
+description = "Deal 6 damage."
+cost = 1
+type = 0
